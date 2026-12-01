@@ -1,0 +1,11 @@
+NexusDB 1.0.0
+Developer: FrostProof Hosting
+
+Install via Pelican:
+1. Admin → Plugins → Import
+2. Upload nexusdb.zip
+3. Install NexusDB
+4. Open NexusDB settings and enter your own phpMyAdmin URL
+5. Open a server → Databases
+
+See README.md for manual installation and authentication details.
