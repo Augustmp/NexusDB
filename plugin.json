@@ -3,13 +3,10 @@
     "name": "NexusDB",
     "author": "FrostProof Hosting",
     "version": "1.0.0",
-    "description": "Add a provider-configurable phpMyAdmin shortcut to the Pelican server Databases page.",
+    "description": "One-click phpMyAdmin access directly from Pelican Panel.",
     "category": "plugin",
     "namespace": "FrostProof\\NexusDB",
     "class": "NexusDBPlugin",
-    "panels": [
-        "admin",
-        "server"
-    ],
+    "panels": ["admin", "server"],
     "api_version": 1
 }
