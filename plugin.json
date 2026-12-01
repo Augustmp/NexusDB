@@ -6,6 +6,7 @@
     "description": "One-click phpMyAdmin access directly from Pelican Panel.",
     "category": "plugin",
     "namespace": "FrostProof\\NexusDB",
+    "update_url": "https://hub.pelican.dev/plugins/nexusdb/update.json",
     "class": "NexusDBPlugin",
     "panels": ["admin", "server"],
     "api_version": 1
